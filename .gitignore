@@ -43,6 +43,7 @@ $RECYCLE.BIN/
 
 # Copilot CLI local config
 .claude/
+.github/
 
 # Local dev notes
 GITHUB_PAGES_FIX.md
